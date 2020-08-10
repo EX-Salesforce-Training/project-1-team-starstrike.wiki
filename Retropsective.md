@@ -9,6 +9,8 @@
   * Self registration
   * Further research would have been helpful
 * Problems displaying Visualforce pages due to security and sharing settings
+* Lack of documentation within our code
+  * Possibly add Documentation as a column on Kanban board to ensure completion
 
 ## Future Implementations
 * Full back-end implementation of Service Cloud
