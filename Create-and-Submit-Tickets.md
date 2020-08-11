@@ -1,4 +1,4 @@
-## Classes & Page
+## Classes & Pages
 * CreateTicketController.cls
 * CreateTicketController.cls-meta.xml
 * CreateTicket.page
