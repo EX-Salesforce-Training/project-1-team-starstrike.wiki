@@ -1,7 +1,6 @@
 ### Components
-TrackAndCommentCasesController.page
-
-TrackAndCommentCasesController.cls
+* TrackAndCommentCasesController.page
+* TrackAndCommentCasesController.cls
 
 ## Overview
 The Visualforce page and the Apex controller work together to give the user the ability to see all open cases. These cases or tickets display the Case Number, Status, Reason, Subject, and most recent comment entered on that specific ticket. The page also gives the user the ability to check-mark which cases to add a new comment to and, upon clicking the **Add New Comment** button, text boxes will appear, allowing the users to enter comments. Once **Save New Comments** is clicked, the page will re-render and display the newest entered comments.
