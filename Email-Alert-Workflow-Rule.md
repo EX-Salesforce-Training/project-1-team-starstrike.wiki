@@ -1,1 +1,3 @@
-The shipping process describes the stages a piece of mail goes through until it is finally delivered. During this process the piece of mail may suffer a loss, which represents an incomplete process. For this reason it is necessary to notify the designated person about the loss occurred.
+The shipping process describes the stages a piece of mail goes through until it is finally delivered. During this process the piece of mail may suffer a loss, which represents an incomplete process. For this reason it is necessary to notify the designated person about the loss occurred.To take action on this process, it was decided to create a workflow rule that allows sending an email alert in case any piece of mail is lost.
+
+This workflow rule evaluates in each stage update of a piece of mail that the new stage is "Lost". When this happens, the system generates an email alert
