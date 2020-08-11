@@ -1,5 +1,6 @@
 ## Processes & Workflows
 * Mail__c.workflow-meta.xml
+** Mail Lost
 
 ## Reason & Solution
 The delivery process is described by the stages an email goes through from the moment a new email is created until it is finally delivered. During this process, the mail can suffer a loss, which represents an incomplete delivery process and can also generate losses for the organization. For this reason, it was necessary to notify the designated person about the loss that occurred,  process it was decided to create a workflow rule that allows sending an alert by email in case any mail is lost.
