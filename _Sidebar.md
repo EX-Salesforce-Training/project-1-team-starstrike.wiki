@@ -4,7 +4,7 @@
 * Mail
   * [Mail List](https://github.com/EX-Salesforce-Training/project-1-team-starstrike/wiki/Mail-List)
   * [Tracking Code](https://github.com/EX-Salesforce-Training/project-1-team-starstrike/wiki/Tracking-Code)
-* [Service Cloud]
+* Service Cloud
   * [Create Tickets](https://github.com/EX-Salesforce-Training/project-1-team-starstrike/wiki/Create-and-Submit-Tickets)
   * [Past Tickets](https://github.com/EX-Salesforce-Training/project-1-team-starstrike/wiki/Past-Cases-Page-and-Controller)
   * [Current Tickets](https://github.com/EX-Salesforce-Training/project-1-team-starstrike/wiki/Track-and-Comment-Tickets)
