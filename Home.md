@@ -1,2 +1,2 @@
-Welcome to the project-1-team-starstrike wiki!
+Welcome to the Starstrike Mail wiki!
 
